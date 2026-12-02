@@ -1,0 +1,13 @@
+{
+  "run": "e001-full",
+  "architectures": ["D-D-D", "D-RI-D", "BF-D-D"],
+  "replicates": [0, 1, 2, 3, 4],
+  "baselines": ["climatology"],
+  "primary_metric": "aggregate_crps",
+  "pairs": [
+    ["D-RI-D", "D-D-D", "validation_selected"],
+    ["BF-D-D", "D-D-D", "beta_forget_control"],
+    ["D-RI-D", "climatology", "versus_statistical"],
+    ["D-D-D", "climatology", "versus_statistical"]
+  ]
+}

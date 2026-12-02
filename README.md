@@ -57,7 +57,11 @@ If an array fails, inspect `vacc/logs` and rerun the same command after the firs
 
 The synthetic suite can run separately with `make h_synthetic PROFILE=pilot`. To parallelize by process, use `SYNTHETIC_PROCESS=... PROFILE=pilot python common.py h_synthetic` after `make c_validate`. Running the whole synthetic task writes a completion manifest used by figure generation.
 
-## Freezing a retrospective holdout
+## Cedar Creek retrospective holdout
+
+The [Cedar Creek protocol](docs/cedar-creek-holdout.md) freezes the middle-layer Bernoulli input comparison selected on validation. Its evaluation plan uses only the selected five-seed fits and plot climatology. The lock binds the plan and the exact fitted checkpoints.
+
+## Freezing other retrospective holdouts
 
 After validation, record the chosen contrasts, practical margins and sensitivity plan in the analysis notes. Freeze the exact run manifest to evaluate the held-out target years explicitly.
 

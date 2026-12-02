@@ -1,0 +1,10 @@
+{
+  "split": "val",
+  "jobs": 15,
+  "draws": 256,
+  "fit_signature": "6963b865cca20d5637af94895c0c740d9b80989d6225eb6ec8815609cc8cb248",
+  "plan_sha256": "384937b1f4fb75df234b90260d9f145ff4e59868d99a303922ad8a5a935680d1",
+  "checkpoint_sha256": "19e591ac148aedfbe769af59791304138d061c2053e7e89533ee97669773e6e3",
+  "architectures": 3,
+  "analysis_split": "val"
+}
