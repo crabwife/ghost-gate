@@ -2,7 +2,7 @@
 
 A reproducible study of whether conditional gate noise changes annual probabilistic forecasts, and whether its distribution, location, depth or refresh schedule matters. The ecological panels are Cedar Creek E001 grassland biomass, Hubbard Brook stream sulfate and Harvard Forest woody carbon. A separate synthetic benchmark has exact generative references at horizons up to 128 steps.
 
-Start with [the validation results](results/RESULTS.md), [experimental design](docs/design.md), [literature](docs/literature.md), [data provenance](docs/provenance.md), and [prior repository audit](docs/prior-work.md). [The architecture catalog](results/architecture_catalog.csv) contains all 291 planned primary and targeted stacks. [The factorial catalog](results/factorial_catalog.csv) enumerates the 2,197 three-layer assignments. Strings give layers bottom to top.
+Start with [the results](results/RESULTS.md), [experimental design](docs/design.md), [literature](docs/literature.md), [data provenance](docs/provenance.md), and [prior repository audit](docs/prior-work.md). [The architecture catalog](results/architecture_catalog.csv) contains all 291 planned primary and targeted stacks. [The factorial catalog](results/factorial_catalog.csv) enumerates the 2,197 three-layer assignments. Strings give layers bottom to top.
 
 ## Local pipeline
 
@@ -59,7 +59,7 @@ The synthetic suite can run separately with `make h_synthetic PROFILE=pilot`. To
 
 ## Cedar Creek retrospective holdout
 
-The [Cedar Creek protocol](docs/cedar-creek-holdout.md) freezes the middle-layer Bernoulli input comparison selected on validation. Its evaluation plan uses only the selected five-seed fits and plot climatology. The lock binds the plan and the exact fitted checkpoints.
+The Cedar Creek validation advantage for middle-layer Bernoulli input gating reversed on the 2001–2004 holdout. The [holdout report](results/cedar-creek-holdout/) includes the scorecards, paired results, and diagnostics. The [Cedar Creek protocol](docs/cedar-creek-holdout.md) documents the frozen comparisons and how to reproduce the run.
 
 ## Freezing other retrospective holdouts
 
@@ -72,7 +72,7 @@ SPLIT=test LOCK_FILE=vacc/submissions/e001-confirmatory-test-lock.json python co
 SPLIT=test python common.py i_analyze
 ```
 
-The Cedar Creek years were already scored in the prior project and are a retrospective check. The present results leave all three holdouts closed.
+The Cedar Creek years were already scored in the prior project, making this a retrospective check.
 
 | Task | Inputs and outputs |
 |---|---|

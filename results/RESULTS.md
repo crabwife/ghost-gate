@@ -1,6 +1,6 @@
-# Validation results and preprint readiness
+# Forecast results and preprint readiness
 
-**Gate noise produced very small changes in the controlled Cedar Creek comparisons.** On Hubbard Brook, the observation-head choice mattered more than gate choice. In the synthetic benchmark, sharing a Beta forget draw improved the Pólya urn forecast at 128 steps, while a fitted Beta–Bernoulli trajectory model had much lower error. The present results support a pilot report. A standalone negative-results preprint needs replicated contrasts, stronger process comparators and uncertainty bounds that extend beyond these particular years and sites.
+**The validation gain from middle-layer Bernoulli input gating reversed on the Cedar Creek holdout.** The bottom-layer Beta forget comparison moved three-year mean CRPS very little. On Hubbard Brook, the observation-head choice mattered more than gate choice. In the synthetic benchmark, sharing a Beta forget draw improved the Pólya urn forecast at 128 steps, while a fitted Beta–Bernoulli trajectory model had much lower error.
 
 ## What ran
 
@@ -13,7 +13,7 @@
 | Hubbard Brook head sensitivity | Eighteen fits across three layouts, two heads and three training replicates |
 | Synthetic benchmarks | Five processes. Thirty-four recurrent fits, two training replicates per policy, exact conditional generators and a training-fitted latent-mixture reference for Pólya |
 | Larger-budget feasibility | Seven representative Cedar Creek full-profile fits and four secondary-policy checks |
-| Holdouts | All new ecological scores use validation targets. The reserved ecological holdouts remain closed |
+| Cedar Creek retrospective holdout | Three fixed layouts with five paired training seeds each, scored against 2001–2004 targets alongside plot climatology |
 
 The continuous-gate maximum absolute errors were 0.000011 in conditional mean and 0.000080 in normalized variance. Synthetic AR(1) positive-control 90% coverage ranged from 87.0% to 87.8% with the exact innovation SD of 0.35 and ensemble median one-step SDs of 0.345–0.347. This provides evidence of implementation and optimization feasibility under a predictable, calibrated reference. Ecological results still require separate baseline checks.
 
@@ -28,6 +28,10 @@ The metric below is fair CRPS of the three-year mean on the original scale. Lowe
 | Harvard Forest, two-seed pilot (Mg C/ha) | Calibrated persistence 67.118 | D 41.345, D-D-D 58.667 | RF-D-D 54.442 |
 
 ### Cedar Creek
+
+Across the five-seed refits, the validation-selected Bernoulli input layout improved three-year mean CRPS by 0.71 g/m² on validation and worsened it by 1.30 g/m² on the holdout. The holdout difference averaged +0.98 and +1.61 g/m² in the two forecast origins. The Beta forget layout differed from the deterministic LSTM by −0.012 g/m² on the holdout. See the [Cedar Creek holdout report](cedar-creek-holdout/) for the scope of the uncertainty estimates, secondary endpoints, and fitting provenance.
+
+#### Earlier screens and pilots
 
 The one-seed screen spans 43.62–46.65 g/m², with median 44.28. The deterministic three-layer model scored 43.86 and 34 of 291 stacks scored lower. Several of the best-scoring stacks differ from D-D-D by less than 0.25 g/m². The one-seed ranking combines the effect of gate design with training variability and optimization under the short budget. The screen evaluates placement in two complementary ways. The Latin-square matrix is a joint design over all three treatment positions. The targeted contrasts compare changes to one layer against a fixed background.
 
@@ -53,6 +57,6 @@ The persistent-coefficient power laws follow from integration of the prescribed 
 
 Balanced screening used 1,666 summed per-fit wall seconds with seven concurrent single-thread CPU workers. The median fit was 5.7 s and maximum process RSS was approximately 352 MiB. Seven representative larger-budget CPU jobs took 5.8–44.3 s each with peak process RSS up to approximately 429 MiB. The small benchmark mean of 22 s projects to about 9 summed fit-slot hours for 1,455 jobs, before validation scoring or cluster queue time. This is a planning estimate based on seven selected layouts, and CPU/GPU speed and time-to-stop will vary.
 
-The next confirmatory bundle has fixed contrast definitions and higher training and particle replication. For a preprint, first test whether matched richer heads, comparable optimizer updates, more forecast origins, and a prospectively held-out series leave the recurrent models competitive. Then compare stochastic gates to deterministic timescale controls and a fitted persistent latent state under equal observation-head capacity. Increase Monte Carlo draws when differences are smaller than empirical sampling variability. The historical 2001–2004 Cedar Creek holdout can answer a retrospective reproducibility question. A new holdout is needed for a confirmatory ecological generalization claim.
+The next confirmatory bundle has fixed contrast definitions and higher training and particle replication. Matched richer heads, comparable optimizer updates, more forecast origins, and a prospectively held-out series would test whether the recurrent models remain competitive. Deterministic timescale controls and a fitted persistent latent state would allow a comparison under equal observation-head capacity. Increase Monte Carlo draws when differences are smaller than empirical sampling variability. A new holdout is needed for a confirmatory ecological generalization claim.
 
 The exact commands and Slurm dependencies are in the repository README. The five-replicate architecture suite, the complete confirmatory suite, and the optional 2,197-stack factorial extension remain available to run. No publication or preprint has been submitted.
