@@ -1,0 +1,15 @@
+{
+  "processes": [
+    "iid",
+    "sticky",
+    "polya",
+    "finite_renewal",
+    "infinite_renewal"
+  ],
+  "training_trajectories": 480,
+  "validation_trajectories": 96,
+  "test_trajectories": 100,
+  "draws": 96,
+  "replicates": 2,
+  "epochs": 14
+}

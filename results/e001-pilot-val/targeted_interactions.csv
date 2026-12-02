@@ -1,0 +1,13 @@
+year,rep,delta,family,reference,contrast
+1997,0,-0.8449587137313616,L,B,distribution_by_gate
+1997,1,0.9203351551321323,L,B,distribution_by_gate
+1998,0,0.9420124802958105,L,B,distribution_by_gate
+1998,1,0.40003516237326214,L,B,distribution_by_gate
+1997,0,-0.9940865827725065,G,B,distribution_by_gate
+1997,1,0.12180736324911867,G,B,distribution_by_gate
+1998,0,0.4002316963364339,G,B,distribution_by_gate
+1998,1,-0.15691210419620272,G,B,distribution_by_gate
+1997,0,-0.44412167385770296,R,B,distribution_by_gate
+1997,1,0.5752581301288493,R,B,distribution_by_gate
+1998,0,0.4868105448783424,R,B,distribution_by_gate
+1998,1,0.10229189445421702,R,B,distribution_by_gate

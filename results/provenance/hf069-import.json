@@ -1,0 +1,11 @@
+{
+  "dataset": "hf069",
+  "doi": "10.6073/pasta/83d7c9df96f1a151b5375662d81784ad",
+  "entity": "hf069-12-biomass-basal.csv",
+  "retrieved_utc": "2026-11-30",
+  "source": "https://harvardforest.fas.harvard.edu/data/p06/hf069/hf069-12-biomass-basal.csv",
+  "author_commit": null,
+  "sha256": "88388d39ba828d03f44fff2840ff6812e2fd7b29111703217a92ae675f40414f",
+  "bytes": 109249,
+  "failed_sources": []
+}

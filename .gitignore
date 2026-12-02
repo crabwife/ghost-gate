@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*/output/*
+!*/output/.gitkeep
+a_import/input/*
+!a_import/input/.gitkeep
+vacc/logs/
+vacc/submissions/

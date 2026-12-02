@@ -1,0 +1,207 @@
+{
+  "raw_rows": 52542,
+  "raw_years": [
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2013,
+    2014,
+    2015,
+    2018,
+    2019
+  ],
+  "cohort_rows": 29848,
+  "raw_cohort_zeros": 0,
+  "excluded_litter_rows": 3717,
+  "sampled_plot_years_with_no_live_row": 0,
+  "expected_grid_absences": 0,
+  "field_treatment_plot_counts": {
+    "1": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "2": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "3": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "4": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "5": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "6": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "7": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "8": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    },
+    "9": {
+      "A": 6,
+      "B": 6,
+      "C": 6
+    }
+  },
+  "top_taxon_masses": [
+    {
+      "field": "C",
+      "plot": 34,
+      "year": 2001,
+      "species": "Corylus americanus",
+      "mass.above": 5886.9
+    },
+    {
+      "field": "C",
+      "plot": 35,
+      "year": 2002,
+      "species": "Quercus ellipsoidalis",
+      "mass.above": 3095.4
+    },
+    {
+      "field": "C",
+      "plot": 34,
+      "year": 1998,
+      "species": "Corylus americanus",
+      "mass.above": 2674.9
+    },
+    {
+      "field": "C",
+      "plot": 34,
+      "year": 1994,
+      "species": "Corylus americanus",
+      "mass.above": 1535.1
+    },
+    {
+      "field": "C",
+      "plot": 34,
+      "year": 2000,
+      "species": "Corylus americanus",
+      "mass.above": 1474.6
+    }
+  ],
+  "units": "g dry mass per square meter",
+  "response": "archived non-litter aboveground harvest mass",
+  "windows": {
+    "train_1": {
+      "windows": 1458,
+      "units": 162,
+      "start_years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ]
+    },
+    "train_3": {
+      "windows": 1134,
+      "units": 162,
+      "start_years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ]
+    },
+    "val_1": {
+      "windows": 648,
+      "units": 162,
+      "start_years": [
+        1997,
+        1998,
+        1999,
+        2000
+      ]
+    },
+    "val_3": {
+      "windows": 324,
+      "units": 162,
+      "start_years": [
+        1997,
+        1998
+      ]
+    },
+    "test_1": {
+      "windows": 648,
+      "units": 162,
+      "start_years": [
+        2001,
+        2002,
+        2003,
+        2004
+      ]
+    },
+    "test_3": {
+      "windows": 324,
+      "units": 162,
+      "start_years": [
+        2001,
+        2002
+      ]
+    }
+  },
+  "unit_years": 3726,
+  "units_count": 162,
+  "scaler": {
+    "center": 5.368293433656965,
+    "scale": 0.5981532436152838,
+    "lo": 4.700413980125645,
+    "hi": 6.053205955298049,
+    "train_median": 222.852
+  },
+  "train_end": 1996
+}

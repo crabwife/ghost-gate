@@ -1,0 +1,11 @@
+{
+  "train_end": 1998,
+  "val_end": 2005,
+  "start": 1972,
+  "end": 2012,
+  "seasonal": false,
+  "entity": "HBEF_stream_chemistry_1963-2013.csv",
+  "commit": "42d27c40f90345697f22d95cd3a64e0cf9544756",
+  "sha256": "b5357f92a7344604399fe48bcadc8fe69e78fa6eb289ff4b567d32ccfd9f75e3",
+  "doi": "10.1002/ecy.1894"
+}

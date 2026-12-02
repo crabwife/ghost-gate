@@ -1,0 +1,292 @@
+architecture,depth,layer_1,layer_2,layer_3,groups,motivation,comparison_group,deterministic_control
+BF,1,BF,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+BI,1,BI,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+D,1,D,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+GF,1,GF,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+LF,1,LF,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+RF,1,RF,,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D
+BF-BF,2,BF,BF,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+BI-BI,2,BI,BI,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+D-D,2,D,D,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+GF-GF,2,GF,GF,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+LF-LF,2,LF,LF,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+RF-RF,2,RF,RF,,depth,compare shorter stacks with the corresponding homogeneous three-layer stack,D at matching depth and homogeneous stacks across depth,D-D
+BF-BF-BF,3,BF,BF,BF,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+BF-BF-D,3,BF,BF,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BF-BFI-BI,3,BF,BFI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-BI-D,3,BF,BI,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+BF-BI-GI,3,BF,BI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-D-BF,3,BF,D,BF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BF-D-BI,3,BF,D,BI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+BF-D-D,3,BF,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+BF-D-GF,3,BF,D,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-D-GI,3,BF,D,GI,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+BF-GF-LF,3,BF,GF,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-GFI-LI,3,BF,GFI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-GI-D,3,BF,GI,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+BF-GI-RI,3,BF,GI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-LF-GFI,3,BF,LF,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-LFI-RF,3,BF,LFI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-LI-BFI,3,BF,LI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-RF-RFI,3,BF,RF,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-RFI-D,3,BF,RFI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BF-RI-LFI,3,BF,RI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-BF-BI,3,BFI,BF,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-BFI-BFI,3,BFI,BFI,BFI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+BFI-BFI-D,3,BFI,BFI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BFI-BI-GFI,3,BFI,BI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-D-BFI,3,BFI,D,BFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BFI-D-D,3,BFI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+BFI-D-GI,3,BFI,D,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-GF-LI,3,BFI,GF,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-GFI-LFI,3,BFI,GFI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-GI-RFI,3,BFI,GI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-LF-RF,3,BFI,LF,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-LFI-RI,3,BFI,LFI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-LI-LF,3,BFI,LI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-RF-D,3,BFI,RF,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-RFI-BF,3,BFI,RFI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BFI-RI-GF,3,BFI,RI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-BF-D,3,BI,BF,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+BI-BF-GI,3,BI,BF,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-BFI-GFI,3,BI,BFI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-BI-BI,3,BI,BI,BI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+BI-BI-D,3,BI,BI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BI-D-BF,3,BI,D,BF,complementary|latin,separate same-family forget and input stochasticity across layers | balanced marginal and pair-position coverage,all orders of the same treatments and corresponding single-active layouts | marginal means by position over the Latin design,D-D-D
+BI-D-BI,3,BI,D,BI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+BI-D-D,3,BI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+BI-GF-RI,3,BI,GF,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-GFI-RFI,3,BI,GFI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-GI-LI,3,BI,GI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-LF-BFI,3,BI,LF,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-LFI-LF,3,BI,LFI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-LI-RF,3,BI,LI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-RF-LFI,3,BI,RF,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-RFI-GF,3,BI,RFI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+BI-RI-D,3,BI,RI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-BF-BF,3,D,BF,BF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-BF-BI,3,D,BF,BI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-BF-D,3,D,BF,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-BF-GF,3,D,BF,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-BF-GI,3,D,BF,GI,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+D-BFI-BFI,3,D,BFI,BFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-BFI-D,3,D,BFI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-BFI-GI,3,D,BFI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-BI-BF,3,D,BI,BF,complementary|latin,separate same-family forget and input stochasticity across layers | balanced marginal and pair-position coverage,all orders of the same treatments and corresponding single-active layouts | marginal means by position over the Latin design,D-D-D
+D-BI-BI,3,D,BI,BI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-BI-D,3,D,BI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-BF,3,D,D,BF,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-BFI,3,D,D,BFI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-BI,3,D,D,BI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-D,3,D,D,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-D-GF,3,D,D,GF,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-GFI,3,D,D,GFI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-GI,3,D,D,GI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-LF,3,D,D,LF,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-LFI,3,D,D,LFI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-LI,3,D,D,LI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-RF,3,D,D,RF,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-RFI,3,D,D,RFI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-D-RI,3,D,D,RI,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-GF-D,3,D,GF,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-GF-GF,3,D,GF,GF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-GF-GI,3,D,GF,GI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-GF-LI,3,D,GF,LI,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+D-GF-RF,3,D,GF,RF,heterogeneous|latin,separate rate-based retention from alternative input noise or binary reset | balanced marginal and pair-position coverage,all orders of the same treatments and continuous single-active layouts | marginal means by position over the Latin design,D-D-D
+D-GFI-D,3,D,GFI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-GFI-GFI,3,D,GFI,GFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-GFI-RI,3,D,GFI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-GI-BF,3,D,GI,BF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+D-GI-D,3,D,GI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-GI-GF,3,D,GI,GF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-GI-GI,3,D,GI,GI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-GI-LF,3,D,GI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-LF-BI,3,D,LF,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-LF-D,3,D,LF,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-LF-LF,3,D,LF,LF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-LF-LI,3,D,LF,LI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-LFI-BFI,3,D,LFI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-LFI-D,3,D,LFI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-LFI-LFI,3,D,LFI,LFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-LI-D,3,D,LI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-LI-GF,3,D,LI,GF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+D-LI-GFI,3,D,LI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-LI-LF,3,D,LI,LF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-LI-LI,3,D,LI,LI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-RF-D,3,D,RF,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-RF-GF,3,D,RF,GF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+D-RF-LI,3,D,RF,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-RF-RF,3,D,RF,RF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-RF-RI,3,D,RF,RI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-RFI-D,3,D,RFI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-RFI-LFI,3,D,RFI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-RFI-RFI,3,D,RFI,RFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+D-RI-D,3,D,RI,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+D-RI-RF,3,D,RI,RF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+D-RI-RFI,3,D,RI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+D-RI-RI,3,D,RI,RI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GF-BF-LF,3,GF,BF,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-BFI-LI,3,GF,BFI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-BI-RI,3,GF,BI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-D-D,3,GF,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+GF-D-GF,3,GF,D,GF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GF-D-GI,3,GF,D,GI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+GF-D-LI,3,GF,D,LI,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+GF-D-RF,3,GF,D,RF,heterogeneous|latin,separate rate-based retention from alternative input noise or binary reset | balanced marginal and pair-position coverage,all orders of the same treatments and continuous single-active layouts | marginal means by position over the Latin design,D-D-D
+GF-GF-D,3,GF,GF,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GF-GF-GF,3,GF,GF,GF,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+GF-GFI-GI,3,GF,GFI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-GI-BF,3,GF,GI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-GI-D,3,GF,GI,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+GF-LF-RFI,3,GF,LF,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-LFI-D,3,GF,LFI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-LI-D,3,GF,LI,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+GF-LI-LFI,3,GF,LI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-RF-BI,3,GF,RF,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-RF-D,3,GF,RF,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+GF-RFI-BFI,3,GF,RFI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GF-RI-GFI,3,GF,RI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-BF-LI,3,GFI,BF,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-BFI-LFI,3,GFI,BFI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-BI-RFI,3,GFI,BI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-D-D,3,GFI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+GFI-D-GFI,3,GFI,D,GFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GFI-D-RI,3,GFI,D,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-GF-GI,3,GFI,GF,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-GFI-D,3,GFI,GFI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GFI-GFI-GFI,3,GFI,GFI,GFI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+GFI-GI-BI,3,GFI,GI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-LF-D,3,GFI,LF,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-LFI-BF,3,GFI,LFI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-LI-GF,3,GFI,LI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-RF-BFI,3,GFI,RF,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-RFI-LF,3,GFI,RFI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GFI-RI-RF,3,GFI,RI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-BF-D,3,GI,BF,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+GI-BF-RI,3,GI,BF,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-BFI-RFI,3,GI,BFI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-BI-LI,3,GI,BI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-D-BF,3,GI,D,BF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+GI-D-D,3,GI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+GI-D-GF,3,GI,D,GF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+GI-D-GI,3,GI,D,GI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GI-D-LF,3,GI,D,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-GF-BF,3,GI,GF,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-GF-D,3,GI,GF,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+GI-GFI-BI,3,GI,GFI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-GI-D,3,GI,GI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+GI-GI-GI,3,GI,GI,GI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+GI-LF-LFI,3,GI,LF,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-LFI-GF,3,GI,LFI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-LI-D,3,GI,LI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-RF-GFI,3,GI,RF,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-RFI-RF,3,GI,RFI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+GI-RI-BFI,3,GI,RI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-BF-GFI,3,LF,BF,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-BFI-RF,3,LF,BFI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-BI-BFI,3,LF,BI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-D-BI,3,LF,D,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-D-D,3,LF,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+LF-D-LF,3,LF,D,LF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LF-D-LI,3,LF,D,LI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+LF-GF-RFI,3,LF,GF,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-GFI-D,3,LF,GFI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-GI-LFI,3,LF,GI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-LF-D,3,LF,LF,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LF-LF-LF,3,LF,LF,LF,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+LF-LFI-LI,3,LF,LFI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-LI-D,3,LF,LI,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+LF-LI-RI,3,LF,LI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-RF-GF,3,LF,RF,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-RFI-GI,3,LF,RFI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LF-RI-BF,3,LF,RI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-BF-RF,3,LFI,BF,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-BFI-RI,3,LFI,BFI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-BI-LF,3,LFI,BI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-D-BFI,3,LFI,D,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-D-D,3,LFI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+LFI-D-LFI,3,LFI,D,LFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LFI-GF-D,3,LFI,GF,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-GFI-BF,3,LFI,GFI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-GI-GF,3,LFI,GI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-LF-LI,3,LFI,LF,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-LFI-D,3,LFI,LFI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LFI-LFI-LFI,3,LFI,LFI,LFI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+LFI-LI-RFI,3,LFI,LI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-RF-GI,3,LFI,RF,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-RFI-GFI,3,LFI,RFI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LFI-RI-BI,3,LFI,RI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-BF-BFI,3,LI,BF,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-BFI-LF,3,LI,BFI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-BI-RF,3,LI,BI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-D-D,3,LI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+LI-D-GF,3,LI,D,GF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+LI-D-GFI,3,LI,D,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-D-LF,3,LI,D,LF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+LI-D-LI,3,LI,D,LI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LI-GF-D,3,LI,GF,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+LI-GF-LFI,3,LI,GF,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-GFI-GF,3,LI,GFI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-GI-D,3,LI,GI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-LF-D,3,LI,LF,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+LI-LF-RI,3,LI,LF,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-LFI-RFI,3,LI,LFI,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-LI-D,3,LI,LI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+LI-LI-LI,3,LI,LI,LI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+LI-RF-BF,3,LI,RF,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-RFI-BI,3,LI,RFI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+LI-RI-GI,3,LI,RI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-BF-RFI,3,RF,BF,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-BFI-D,3,RF,BFI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-BI-LFI,3,RF,BI,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-D-D,3,RF,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+RF-D-GF,3,RF,D,GF,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+RF-D-LI,3,RF,D,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-D-RF,3,RF,D,RF,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RF-D-RI,3,RF,D,RI,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+RF-GF-BI,3,RF,GF,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-GF-D,3,RF,GF,D,heterogeneous,separate rate-based retention from alternative input noise or binary reset,all orders of the same treatments and continuous single-active layouts,D-D-D
+RF-GFI-BFI,3,RF,GFI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-GI-GFI,3,RF,GI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-LF-GF,3,RF,LF,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-LFI-GI,3,RF,LFI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-LI-BF,3,RF,LI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-RF-D,3,RF,RF,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RF-RF-RF,3,RF,RF,RF,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+RF-RFI-RI,3,RF,RFI,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RF-RI-D,3,RF,RI,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+RF-RI-LF,3,RF,RI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-BF-D,3,RFI,BF,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-BFI-BF,3,RFI,BFI,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-BI-GF,3,RFI,BI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-D-D,3,RFI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+RFI-D-LFI,3,RFI,D,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-D-RFI,3,RFI,D,RFI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RFI-GF-BFI,3,RFI,GF,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-GFI-LF,3,RFI,GFI,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-GI-RF,3,RFI,GI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-LF-GI,3,RFI,LF,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-LFI-GFI,3,RFI,LFI,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-LI-BI,3,RFI,LI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-RF-RI,3,RFI,RF,RI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RFI-RFI-D,3,RFI,RFI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RFI-RFI-RFI,3,RFI,RFI,RFI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D
+RFI-RI-LI,3,RFI,RI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-BF-LFI,3,RI,BF,LFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-BFI-GF,3,RI,BFI,GF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-BI-D,3,RI,BI,D,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-D-D,3,RI,D,D,one_stochastic,hold both other layers deterministic to isolate active depth,other single-active placements and D-D-D,D-D-D
+RI-D-RF,3,RI,D,RF,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+RI-D-RFI,3,RI,D,RFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-D-RI,3,RI,D,RI,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RI-GF-GFI,3,RI,GF,GFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-GFI-RF,3,RI,GFI,RF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-GI-BFI,3,RI,GI,BFI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-LF-BF,3,RI,LF,BF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-LFI-BI,3,RI,LFI,BI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-LI-GI,3,RI,LI,GI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-RF-D,3,RI,RF,D,complementary,separate same-family forget and input stochasticity across layers,all orders of the same treatments and corresponding single-active layouts,D-D-D
+RI-RF-LF,3,RI,RF,LF,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-RFI-LI,3,RI,RFI,LI,latin,balanced marginal and pair-position coverage,marginal means by position over the Latin design,D-D-D
+RI-RI-D,3,RI,RI,D,two_identical,hold family and gate fixed while moving the deterministic layer,other deterministic placements and matching homogeneous stack,D-D-D
+RI-RI-RI,3,RI,RI,RI,homogeneous|latin,check repeated use of the same family and gated contribution | balanced marginal and pair-position coverage,matching deterministic depth and corresponding shorter stacks if available | marginal means by position over the Latin design,D-D-D

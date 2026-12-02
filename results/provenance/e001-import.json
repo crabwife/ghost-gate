@@ -1,0 +1,13 @@
+{
+  "dataset": "e001",
+  "doi": "10.5061/dryad.dbrv15f5t",
+  "entity": "e001-aboveground-mass-2019-09-13.csv",
+  "retrieved_utc": "2026-11-30",
+  "source": "https://raw.githubusercontent.com/melissadesiervo1031/CedarCreekconvergence/6838a98a6886e51d1265ec6923f6cea3bd0f53e0/data/e001-aboveground-mass-2019-09-13.csv",
+  "author_commit": "6838a98a6886e51d1265ec6923f6cea3bd0f53e0",
+  "sha256": "d2563941a4fa6bdaa738d6d048dd34ba3991e4ec8c9e8a42ac578c40176d1136",
+  "bytes": 3083092,
+  "failed_sources": [
+    "https://datadryad.org/downloads/file_stream/2244942: HTTP Error 403: Forbidden"
+  ]
+}

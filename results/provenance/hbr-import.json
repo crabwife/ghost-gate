@@ -1,0 +1,11 @@
+{
+  "dataset": "hbr",
+  "doi": "10.1002/ecy.1894",
+  "entity": "HBEF_stream_chemistry_1963-2013.csv",
+  "retrieved_utc": "2026-11-30",
+  "source": "https://raw.githubusercontent.com/HBEF/hbef/42d27c40f90345697f22d95cd3a64e0cf9544756/data_cleaning/data_original/HBEF_stream_chemistry_1963-2013.csv",
+  "author_commit": "42d27c40f90345697f22d95cd3a64e0cf9544756",
+  "sha256": "b5357f92a7344604399fe48bcadc8fe69e78fa6eb289ff4b567d32ccfd9f75e3",
+  "bytes": 2475838,
+  "failed_sources": []
+}

@@ -1,0 +1,64 @@
+{
+  "seed": 63,
+  "context": 6,
+  "horizon": 3,
+  "width": 12,
+  "dispersion": 0.08,
+  "dispersion_bounds": [
+    0.005,
+    0.35
+  ],
+  "gate_logit_limit": 6,
+  "learning_rate": 0.01,
+  "datasets": {
+    "e001": {
+      "train_end": 1996,
+      "val_end": 2000,
+      "start": 1982,
+      "end": 2004,
+      "seasonal": false
+    }
+  },
+  "profiles": {
+    "smoke": {
+      "replicates": 1,
+      "epochs": 3,
+      "patience": 3,
+      "batch": 192,
+      "train_draws": 2,
+      "eval_draws": 24
+    },
+    "pilot": {
+      "replicates": 2,
+      "epochs": 22,
+      "patience": 7,
+      "batch": 128,
+      "train_draws": 3,
+      "eval_draws": 96
+    },
+    "full": {
+      "replicates": 5,
+      "epochs": 70,
+      "patience": 12,
+      "batch": 128,
+      "train_draws": 8,
+      "eval_draws": 256
+    },
+    "confirmatory": {
+      "replicates": 10,
+      "epochs": 70,
+      "patience": 12,
+      "batch": 128,
+      "train_draws": 8,
+      "eval_draws": 512
+    },
+    "balanced_pilot": {
+      "replicates": 1,
+      "epochs": 12,
+      "patience": 12,
+      "batch": 160,
+      "train_draws": 2,
+      "eval_draws": 48
+    }
+  }
+}

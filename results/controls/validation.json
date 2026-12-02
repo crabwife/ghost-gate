@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "grid_points_per_family": 3007,
+  "draws_per_grid_point": 50000,
+  "checks": [
+    {
+      "family": "B",
+      "max_mean_error": 1.1102230246251565e-16,
+      "max_normalized_variance_error": 1.0338387044310499e-14
+    },
+    {
+      "family": "L",
+      "max_mean_error": 1.0525285498719228e-05,
+      "max_normalized_variance_error": 7.938365019191076e-05
+    },
+    {
+      "family": "G",
+      "max_mean_error": 1.1102230246251565e-16,
+      "max_normalized_variance_error": 1.154751206443421e-05
+    }
+  ]
+}

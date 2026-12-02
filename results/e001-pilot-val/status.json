@@ -1,0 +1,8 @@
+{
+  "split": "val",
+  "jobs": 28,
+  "draws": 96,
+  "fit_signature": "d7ab9052cbcbf4975c58b9a4893ababdf1e6832713f1bf595d8e4f878a2400b9",
+  "architectures": 14,
+  "analysis_split": "val"
+}

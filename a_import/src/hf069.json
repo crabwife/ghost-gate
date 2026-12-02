@@ -1,0 +1,13 @@
+{
+  "train_end": 2014,
+  "val_end": 2019,
+  "start": 1998,
+  "end": 2024,
+  "seasonal": false,
+  "entity": "hf069-12-biomass-basal.csv",
+  "url": "https://harvardforest.fas.harvard.edu/data/p06/hf069/hf069-12-biomass-basal.csv",
+  "sha256": "88388d39ba828d03f44fff2840ff6812e2fd7b29111703217a92ae675f40414f",
+  "doi": "10.6073/pasta/83d7c9df96f1a151b5375662d81784ad",
+  "version": 47,
+  "license": "CC0-1.0"
+}
